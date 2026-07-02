@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://poetic-jelly-55efb2.netlify.app/sitemap.xml
